@@ -5,7 +5,6 @@
 🔭 Atualmente trabalhando/estudando:
 - 🛰️ Sistemas Espaciais
 - 🌎 Observação da Terra
-- 🎛️ Sistemas de Controle
 - 📡 Processamento de Sinais
 - 🐍 Python para Engenharia
 - 💻 Desenvolvimento e simulação
